@@ -1,4 +1,4 @@
-export class CreateLinkDto {
+export class CreateExampleDto {
   title: string;
   url: string;
   description: string;
