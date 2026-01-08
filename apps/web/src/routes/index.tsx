@@ -7,7 +7,7 @@ export const Route = createFileRoute('/')({
 function App() {
   return (
     <div className="underline">
-     <h1>Hello world!</h1>
+      <h1>Hello world!</h1>
     </div>
   )
 }
